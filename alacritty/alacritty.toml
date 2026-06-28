@@ -1,0 +1,6 @@
+[general]
+import = [
+
+	"~/.config/alacritty/catpuccin-mocha.toml"
+
+]
